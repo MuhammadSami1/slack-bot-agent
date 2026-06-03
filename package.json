@@ -1,0 +1,27 @@
+{
+  "name": "slack-bot-agent",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node dist/index.js",
+    "dev": "npx tsx --watch index.ts",
+    "build": "tsc",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Muhammad Sami",
+  "license": "MIT",
+  "description": "A simple Slack bot agent built with Node.js and TypeScript.",
+  "keywords": [
+    "slack",
+    "bot",
+    "agent",
+    "nodejs",
+    "typescript"
+  ],
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3"
+  }
+}
